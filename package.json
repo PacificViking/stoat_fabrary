@@ -1,0 +1,23 @@
+{
+  "name": "stoat_fabrary",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "npx ts-node index.ts"
+  },
+  "dependencies": {
+    "@flesh-and-blood/cards": "^3.6.217",
+    "@flesh-and-blood/search": "^3.6.217",
+    "@flesh-and-blood/types": "^3.6.217",
+    "stoat.js": "^7.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
